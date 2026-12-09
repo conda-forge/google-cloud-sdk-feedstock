@@ -15,7 +15,7 @@ source:
   sha256: d019e2db5dbfc20aeb2f7f095fb9acfc9e4e770635d353bae38158df49887b48  # [osx and arm64]
 
 build:
-  number: 0
+  number: 1
   skip: true  # [win]
 
 requirements:
