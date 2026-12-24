@@ -1,4 +1,4 @@
-{% set version = "596.0.1" %}
+{% set version = "596.0.2" %}
 
 package:
   name: google-cloud-sdk
@@ -6,13 +6,13 @@ package:
 
 source:
   url: https://dl.google.com/dl/cloudsdk/channels/rapid/downloads/google-cloud-sdk-{{ version }}-linux-x86_64.tar.gz  # [linux and x86_64]
-  sha256: ad9949a7c7827207134d8a1b9da1505e4dd9d2924bf36cf44d1acd44c0e1e1a7  # [linux and x86_64]
+  sha256: 6bcec95729b083f8f2246748837ce25b99bcc43d4bf4ae88e5ff7f24a9c9b26c  # [linux and x86_64]
   url: https://dl.google.com/dl/cloudsdk/channels/rapid/downloads/google-cloud-sdk-{{ version }}-linux-arm.tar.gz  # [linux and aarch64]
-  sha256: 88c6022ec6c3e7275a025ddb9c2a6c8e8d74e0f5f45bc87edf8dbd89312d9aa5  # [linux and aarch64]
+  sha256: c72b2e92bf9ecdc27fe575aabc8e0a16c21a5e5bbcc6963015b7f65c0fe934c1  # [linux and aarch64]
   url: https://dl.google.com/dl/cloudsdk/channels/rapid/downloads/google-cloud-sdk-{{ version }}-darwin-x86_64.tar.gz  # [osx and x86_64]
-  sha256: 8e133e6787470808f6262fb4ae4c17dda5560f04c457bfc9605701dcd453921d  # [osx and x86_64]
+  sha256: 9929af02ef88f18d01edcd9a18c6151ccbce65540d0ae394611ebd7b76f07062  # [osx and x86_64]
   url: https://dl.google.com/dl/cloudsdk/channels/rapid/downloads/google-cloud-sdk-{{ version }}-darwin-arm.tar.gz  # [osx and arm64]
-  sha256: e7651d279b7b29770d186c95e920f20c90b2211619f2fb583c8c39bfe3da6e60  # [osx and arm64]
+  sha256: 1c10df44ed632a8fabbcd2c29e1bfea8afa3b4554aa89e1a816a659e1b3eef72  # [osx and arm64]
 
 build:
   number: 0
